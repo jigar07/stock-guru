@@ -1,6 +1,6 @@
 # Universe Reference
 
-All universe files live in `~/Documents/stockmarket/canslim-screener/universes/`.
+All universe files live in `~/Documents/stock-guru/runtime/canslim-screener/universes/`.
 Shared by CANSLIM screener and Guru screener.
 
 ## Available Universes
@@ -41,7 +41,7 @@ Shared by CANSLIM screener and Guru screener.
 ## TA Screener Universes
 
 TA screener uses its own `data/indices.yaml` at:
-`~/Documents/stockmarket/technical-analysis-screener/data/indices.yaml`
+`~/Documents/stock-guru/runtime/technical-analysis-screener/data/indices.yaml`
 
 Key entries: NIFTY50, NIFTYNXT50, NIFTY_UNIVERSE (broad ~150 stocks).
 

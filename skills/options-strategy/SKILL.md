@@ -12,13 +12,13 @@ description: |
 ## Location
 
 ```
-~/Documents/stockmarket/options-strategy-agent/
+~/Documents/stock-guru/runtime/options-strategy-agent/
 ```
 
 ## Setup
 
 ```bash
-cd ~/Documents/stockmarket/options-strategy-agent
+cd ~/Documents/stock-guru/runtime/options-strategy-agent
 source .venv/bin/activate
 ```
 

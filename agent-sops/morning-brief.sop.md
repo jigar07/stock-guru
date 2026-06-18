@@ -15,7 +15,7 @@
 
 ### Step 1 — TA Daily Scan
 ```bash
-cd ~/Documents/stockmarket/technical-analysis-screener
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener
 source .venv/bin/activate
 python scripts/screener.py --index NIFTY50 --tf 1d
 python scripts/screener.py --index NIFTYNXT50 --tf 1d
@@ -24,7 +24,7 @@ Capture: top BUY candidates, any SELL warnings on held positions.
 
 ### Step 2 — CANSLIM 52W High Check
 ```bash
-cd ~/Documents/stockmarket/canslim-screener
+cd ~/Documents/stock-guru/runtime/canslim-screener
 source .venv/bin/activate
 python find_52w_high.py NIFTY50 NIFTYNXT50
 ```
@@ -32,7 +32,7 @@ If any found at 52W high → note for potential CANSLIM scoring later.
 
 ### Step 3 — Options Regime Check
 ```bash
-cd ~/Documents/stockmarket/options-strategy-agent
+cd ~/Documents/stock-guru/runtime/options-strategy-agent
 source .venv/bin/activate
 python scripts/agent.py --scan NIFTY --mock
 ```

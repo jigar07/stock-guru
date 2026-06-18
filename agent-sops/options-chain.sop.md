@@ -9,7 +9,7 @@
 
 ### Step 1 — Fetch Chain
 ```bash
-cd ~/Documents/stockmarket/options-strategy-agent
+cd ~/Documents/stock-guru/runtime/options-strategy-agent
 source .venv/bin/activate
 python scripts/agent.py --chain NIFTY
 # Save for replay:

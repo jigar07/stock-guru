@@ -11,7 +11,7 @@
 
 ### Step 1 — Run Screen
 ```bash
-cd ~/Documents/stockmarket/guru-screener
+cd ~/Documents/stock-guru/runtime/guru-screener
 PYTHON=../canslim-screener/.venv/bin/python
 
 # Filter strategies (PASS/WATCH/FAIL)

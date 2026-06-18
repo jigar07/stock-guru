@@ -20,7 +20,7 @@ Identify the correct ticker with exchange suffix.
 
 ### Step 2 — CANSLIM Analysis
 ```bash
-cd ~/Documents/stockmarket/canslim-screener
+cd ~/Documents/stock-guru/runtime/canslim-screener
 source .venv/bin/activate
 python screener.py <TICKER>
 ```
@@ -28,7 +28,7 @@ Capture: composite score /100, per-letter breakdown, verdict, red flags.
 
 ### Step 3 — TA Analysis (Daily + Weekly)
 ```bash
-cd ~/Documents/stockmarket/technical-analysis-screener
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener
 source .venv/bin/activate
 python scripts/screener.py --stocks <TICKER> --tf 1d
 python scripts/screener.py --stocks <TICKER> --tf 1w
@@ -37,7 +37,7 @@ Capture: daily verdict + weekly verdict + confluence count + key levels.
 
 ### Step 4 — Guru Screener (all strategies)
 ```bash
-cd ~/Documents/stockmarket/guru-screener
+cd ~/Documents/stock-guru/runtime/guru-screener
 PYTHON=../canslim-screener/.venv/bin/python
 $PYTHON screen.py NIFTY50 --strategy graham-defensive --limit 1  # filter just this stock
 $PYTHON screen.py NIFTY50 --strategy buffett-quality --limit 1

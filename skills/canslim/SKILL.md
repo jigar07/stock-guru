@@ -12,13 +12,13 @@ description: |
 ## Location
 
 ```
-~/Documents/stockmarket/canslim-screener/
+~/Documents/stock-guru/runtime/canslim-screener/
 ```
 
 ## Setup
 
 ```bash
-cd ~/Documents/stockmarket/canslim-screener
+cd ~/Documents/stock-guru/runtime/canslim-screener
 source .venv/bin/activate
 ```
 

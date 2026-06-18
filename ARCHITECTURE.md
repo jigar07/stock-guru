@@ -24,7 +24,7 @@ Market Data (yfinance) ──→ Fetcher/DataClient ──→ Feature Extraction
 
 ### Code Location
 
-All executable code lives in `~/Documents/stockmarket/`:
+All executable code lives in `~/Documents/stock-guru/runtime/`:
 
 | Agent | Code Path | Entry Point |
 |---|---|---|

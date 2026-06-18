@@ -14,7 +14,7 @@
 
 ### Step 1 — Setup
 ```bash
-cd ~/Documents/stockmarket/technical-analysis-screener
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener
 source .venv/bin/activate
 ```
 

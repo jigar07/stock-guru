@@ -10,7 +10,7 @@
 
 ### Step 1 — Run Scan
 ```bash
-cd ~/Documents/stockmarket/options-strategy-agent
+cd ~/Documents/stock-guru/runtime/options-strategy-agent
 source .venv/bin/activate
 python scripts/agent.py --scan NIFTY
 # Outside market hours:

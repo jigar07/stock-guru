@@ -9,7 +9,7 @@
 
 ### Step 1 — Run Screener
 ```bash
-cd ~/Documents/stockmarket/canslim-screener
+cd ~/Documents/stock-guru/runtime/canslim-screener
 source .venv/bin/activate
 python screener.py <TICKER>
 ```

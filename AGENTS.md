@@ -26,20 +26,20 @@ Multi-agent system for Indian & US equity screening, technical analysis, options
 
 ## Build & Run
 
-Python 3.12+ with uv/pip. All scripts live in the [stockmarket monorepo](../stockmarket/).
+Python 3.12+ with uv/pip. All scripts live in `./runtime/` (the [stockmarket monorepo](https://github.com/jigar07/stockmarket) bundled here as a git submodule). After cloning, run `git submodule update --init --recursive` if you skipped `--recurse-submodules`.
 
 ```bash
 # Daily brief (TA + CANSLIM + options scan)
-cd ~/Documents/stockmarket && ./morning.sh
+cd ~/Documents/stock-guru/runtime && ./morning.sh
 
 # Weekly deep scan
-cd ~/Documents/stockmarket && ./weekly.sh
+cd ~/Documents/stock-guru/runtime && ./weekly.sh
 
 # Individual agents
-cd ~/Documents/stockmarket/technical-analysis-screener && python scripts/screener.py --index NIFTY50
-cd ~/Documents/stockmarket/canslim-screener && python screener.py --universe india_nifty50
-cd ~/Documents/stockmarket/options-strategy-agent && python scripts/agent.py --scan NIFTY
-cd ~/Documents/stockmarket/guru-screener && python screen.py NIFTY500 --strategy graham-defensive
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener && python scripts/screener.py --index NIFTY50
+cd ~/Documents/stock-guru/runtime/canslim-screener && python screener.py --universe india_nifty50
+cd ~/Documents/stock-guru/runtime/options-strategy-agent && python scripts/agent.py --scan NIFTY
+cd ~/Documents/stock-guru/runtime/guru-screener && python screen.py NIFTY500 --strategy graham-defensive
 ```
 
 ## Structure
@@ -55,7 +55,7 @@ stock-guru/
 └── data/                        ← universe definitions, config references
 ```
 
-Scripts & code live in `~/Documents/stockmarket/` (the monorepo). This folder is the **brain** — agent definitions, knowledge, and orchestration logic.
+Scripts & code live in `./runtime/` — the [stockmarket monorepo](https://github.com/jigar07/stockmarket) bundled as a git submodule. The top-level folder is the **brain** (agent definitions, knowledge, orchestration); `runtime/` is the **executable layer** (Python scripts, data fetchers, generated reports). Single `git clone --recurse-submodules` gets both.
 
 ## Key Conventions
 

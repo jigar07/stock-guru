@@ -10,7 +10,7 @@
 
 ### Step 1 — Run All 8 Strategies
 ```bash
-cd ~/Documents/stockmarket/guru-screener
+cd ~/Documents/stock-guru/runtime/guru-screener
 PYTHON=../canslim-screener/.venv/bin/python
 
 $PYTHON screen.py <UNIVERSE> --strategy graham-defensive

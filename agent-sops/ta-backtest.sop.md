@@ -11,7 +11,7 @@
 
 ### Step 1 — Run Backtest
 ```bash
-cd ~/Documents/stockmarket/technical-analysis-screener
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener
 source .venv/bin/activate
 python scripts/backtest.py --index <INDEX> --tf <TF> --start <YYYY-MM-DD> --end <YYYY-MM-DD>
 ```

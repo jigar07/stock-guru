@@ -15,7 +15,7 @@
 
 ### Step 1 — Run Analysis
 ```bash
-cd ~/Documents/stockmarket/technical-analysis-screener
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener
 source .venv/bin/activate
 python scripts/screener.py --stocks <TICKER1> [TICKER2] --tf <TF>
 ```

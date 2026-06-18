@@ -11,13 +11,13 @@ description: |
 ## Location
 
 ```
-~/Documents/stockmarket/technical-analysis-screener/
+~/Documents/stock-guru/runtime/technical-analysis-screener/
 ```
 
 ## Setup
 
 ```bash
-cd ~/Documents/stockmarket/technical-analysis-screener
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener
 source .venv/bin/activate
 ```
 

@@ -1,6 +1,6 @@
 # Stock Guru — Cheatsheet
 
-One-liner reference for every capability. All paths from `~/Documents/stockmarket/`.
+One-liner reference for every capability. All paths from `~/Documents/stock-guru/runtime/`.
 
 ---
 

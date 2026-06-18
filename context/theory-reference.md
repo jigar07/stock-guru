@@ -5,7 +5,7 @@ These files are NOT duplicated into stock-guru — they remain in the stockmarke
 
 ## Technical Analysis Theory
 
-Location: `~/Documents/stockmarket/context/Technical Analysis/`
+Location: `~/Documents/stock-guru/runtime/context/Technical Analysis/`
 
 | File | Content |
 |---|---|
@@ -16,7 +16,7 @@ Location: `~/Documents/stockmarket/context/Technical Analysis/`
 
 ## Options Strategy Theory
 
-Location: `~/Documents/stockmarket/context/Options Strategy/`
+Location: `~/Documents/stock-guru/runtime/context/Options Strategy/`
 
 | File | Content |
 |---|---|
@@ -33,7 +33,7 @@ Source: Kapil Options 360 course, cross-checked with Hull & Natenberg.
 
 ## Investor Strategy Reference (Guru Screener Source of Truth)
 
-Location: `~/Documents/stockmarket/reference/`
+Location: `~/Documents/stock-guru/runtime/reference/`
 
 | File | Content |
 |---|---|
@@ -49,7 +49,7 @@ Any threshold change in code should trace back to a specific page/quote in these
 
 ## CANSLIM Methodology
 
-Location: `~/Documents/stockmarket/canslim-screener/docs/`
+Location: `~/Documents/stock-guru/runtime/canslim-screener/docs/`
 
 | File | Content |
 |---|---|

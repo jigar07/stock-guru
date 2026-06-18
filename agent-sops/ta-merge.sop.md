@@ -9,7 +9,7 @@
 
 ### Step 1 — Run MTF Analysis
 ```bash
-cd ~/Documents/stockmarket/technical-analysis-screener
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener
 source .venv/bin/activate
 python scripts/mtf.py --index <INDEX>
 ```

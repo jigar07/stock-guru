@@ -12,13 +12,13 @@ description: |
 ## Location
 
 ```
-~/Documents/stockmarket/guru-screener/
+~/Documents/stock-guru/runtime/guru-screener/
 ```
 
 ## Setup
 
 ```bash
-cd ~/Documents/stockmarket/guru-screener
+cd ~/Documents/stock-guru/runtime/guru-screener
 # Uses canslim-screener's venv (shared dependencies)
 PYTHON=../canslim-screener/.venv/bin/python
 ```
@@ -79,6 +79,6 @@ Use **NIFTY500 / MIDCAP150 / SP500** for meaningful candidate lists.
 
 ## Reference Docs
 
-Strategy rules, thresholds, and rationale: `~/Documents/stockmarket/reference/`
+Strategy rules, thresholds, and rationale: `~/Documents/stock-guru/runtime/reference/`
 - `benjamin-graham.md`, `warren-buffett.md`, `peter-lynch.md`
 - `james-oshaughnessy.md`, `joel-greenblatt.md`, `joseph-piotroski.md`

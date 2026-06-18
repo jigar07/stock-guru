@@ -9,7 +9,7 @@
 
 ### Step 1 — Find 52W Highs
 ```bash
-cd ~/Documents/stockmarket/canslim-screener
+cd ~/Documents/stock-guru/runtime/canslim-screener
 source .venv/bin/activate
 python find_52w_high.py NIFTY50 NIFTYNXT50
 # Or broader:

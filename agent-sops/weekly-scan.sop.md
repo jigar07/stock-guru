@@ -15,7 +15,7 @@
 
 ### Step 1 — TA Weekly + MTF Analysis
 ```bash
-cd ~/Documents/stockmarket/technical-analysis-screener
+cd ~/Documents/stock-guru/runtime/technical-analysis-screener
 source .venv/bin/activate
 python scripts/screener.py --index NIFTY_UNIVERSE --tf 1w
 python scripts/mtf.py --index NIFTY_UNIVERSE
@@ -24,7 +24,7 @@ Capture: stocks where daily AND weekly align (high conviction signals).
 
 ### Step 2 — CANSLIM Full Universe Screen
 ```bash
-cd ~/Documents/stockmarket/canslim-screener
+cd ~/Documents/stock-guru/runtime/canslim-screener
 source .venv/bin/activate
 python screener.py --universe india_nifty500
 python canslim_52w_highs.py NIFTY500 --min-composite 70
@@ -33,7 +33,7 @@ Capture: top 10 by composite score + 52W high candidates scoring Strong+.
 
 ### Step 3 — Guru Cross-Check (top CANSLIM picks)
 ```bash
-cd ~/Documents/stockmarket/guru-screener
+cd ~/Documents/stock-guru/runtime/guru-screener
 PYTHON=../canslim-screener/.venv/bin/python
 $PYTHON screen.py NIFTY500 --strategy lynch-garp
 $PYTHON screen.py NIFTY500 --strategy piotroski-fscore
@@ -53,7 +53,7 @@ Update watchlist with:
 - Position sizing pre-calc for top 3 candidates
 
 ### Step 6 — Weekly Report
-Save to `~/Documents/stockmarket/weekly_reports/<date>/`:
+Save to `~/Documents/stock-guru/runtime/weekly_reports/<date>/`:
 - `SUMMARY.md` — executive summary
 - `ta_weekly_*.md` — full TA results
 - `canslim_*.md` — full CANSLIM results

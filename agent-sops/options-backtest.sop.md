@@ -10,7 +10,7 @@
 
 ### Step 1 — Run Backtest
 ```bash
-cd ~/Documents/stockmarket/options-strategy-agent
+cd ~/Documents/stock-guru/runtime/options-strategy-agent
 source .venv/bin/activate
 
 # Single strategy
