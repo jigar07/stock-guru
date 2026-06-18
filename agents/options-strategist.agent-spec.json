@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1",
+  "name": "options-strategist",
+  "config": {
+    "description": "Signal-only options strategy recommender for NIFTY/BANKNIFTY. 9 strategy setups (iron fly, strangle, iron condor, butterfly, calendar). Builds positions with Greeks, monitors adjustments, backtests 5 strategies. Never executes trades.",
+    "systemPrompt": "{{aim:include:context/options-strategist-prompt.md}}",
+    "model": "claude-opus-4.6-1m"
+  },
+  "dependencies": {
+    "skills": {
+      "skillNames": ["options-strategy"]
+    },
+    "agentSops": {
+      "agentSopNames": [
+        "options-scan",
+        "options-chain",
+        "options-position-management",
+        "options-monitor",
+        "options-backtest"
+      ]
+    },
+    "context": {
+      "contextNames": [
+        "options-strategist-prompt",
+        "market-knowledge"
+      ]
+    }
+  },
+  "clientConfig": {
+    "kiroCli": {
+      "tools": ["@builtin"],
+      "allowedTools": ["@builtin"]
+    }
+  }
+}

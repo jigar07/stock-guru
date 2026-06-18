@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1",
+  "name": "canslim-screener",
+  "config": {
+    "description": "CANSLIM stock screener implementing William O'Neil's methodology. 7-letter scoring (raw /14, weighted composite /100, 7-band rating). Multi-market: US, India, Japan, Europe. Supports single stock, batch, universe screens, 52-week high scans, and chained 52W+CANSLIM analysis.",
+    "systemPrompt": "{{aim:include:context/canslim-prompt.md}}",
+    "model": "claude-opus-4.6-1m"
+  },
+  "dependencies": {
+    "skills": {
+      "skillNames": ["canslim"]
+    },
+    "agentSops": {
+      "agentSopNames": [
+        "canslim-single-stock",
+        "canslim-batch-screen",
+        "canslim-52w-high-chain"
+      ]
+    },
+    "context": {
+      "contextNames": [
+        "canslim-prompt",
+        "market-knowledge"
+      ]
+    }
+  },
+  "clientConfig": {
+    "kiroCli": {
+      "tools": ["@builtin"],
+      "allowedTools": ["@builtin"]
+    }
+  }
+}

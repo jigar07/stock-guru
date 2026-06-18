@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1",
+  "name": "ta-screener",
+  "config": {
+    "description": "Multi-timeframe Technical Analysis screener. Runs BUY/SELL/ZONE verdicts with R-multiple trade plans (Entry, SL, T1=2R, T2=3R, Trail=1.6R). Supports NIFTY50, NIFTYNXT50, and any index in data/indices.yaml. Timeframes: 5m, 15m, 75m, 1h, 1d, 1w, 1mo.",
+    "systemPrompt": "{{aim:include:context/ta-screener-prompt.md}}",
+    "model": "claude-opus-4.6-1m"
+  },
+  "dependencies": {
+    "skills": {
+      "skillNames": ["ta-screener"]
+    },
+    "agentSops": {
+      "agentSopNames": [
+        "ta-screening",
+        "ta-single-stock",
+        "ta-backtest",
+        "ta-merge"
+      ]
+    },
+    "context": {
+      "contextNames": [
+        "ta-screener-prompt",
+        "market-knowledge"
+      ]
+    }
+  },
+  "clientConfig": {
+    "kiroCli": {
+      "tools": ["@builtin"],
+      "allowedTools": ["@builtin"]
+    }
+  }
+}

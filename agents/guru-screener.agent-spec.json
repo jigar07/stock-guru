@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1",
+  "name": "guru-screener",
+  "config": {
+    "description": "Fundamental screener encoding legendary investor strategies. 8 presets: Graham Defensive, Buffett Quality, Lynch GARP, Cornerstone Growth/Value (O'Shaughnessy), Magic Formula (Greenblatt), Piotroski F-Score, Value Composite. Outputs PASS/WATCH/FAIL or top-N ranked lists.",
+    "systemPrompt": "{{aim:include:context/guru-screener-prompt.md}}",
+    "model": "claude-opus-4.6-1m"
+  },
+  "dependencies": {
+    "skills": {
+      "skillNames": ["guru-screener"]
+    },
+    "agentSops": {
+      "agentSopNames": [
+        "guru-single-strategy",
+        "guru-multi-strategy",
+        "guru-compare-investors"
+      ]
+    },
+    "context": {
+      "contextNames": [
+        "guru-screener-prompt",
+        "market-knowledge"
+      ]
+    }
+  },
+  "clientConfig": {
+    "kiroCli": {
+      "tools": ["@builtin"],
+      "allowedTools": ["@builtin"]
+    }
+  }
+}

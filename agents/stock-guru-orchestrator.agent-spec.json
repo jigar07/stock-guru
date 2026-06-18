@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1",
+  "name": "stock-guru-orchestrator",
+  "config": {
+    "description": "Master orchestrator that routes user intent to the correct sub-agent (TA, Options, CANSLIM, Guru) and composes multi-agent flows like morning briefs and full-stock analysis.",
+    "systemPrompt": "{{aim:include:context/orchestrator-prompt.md}}",
+    "model": "claude-opus-4.6-1m"
+  },
+  "dependencies": {
+    "skills": {
+      "skillNames": [
+        "ta-screener",
+        "options-strategy",
+        "canslim",
+        "guru-screener"
+      ]
+    },
+    "agentSops": {
+      "agentSopNames": [
+        "morning-brief",
+        "weekly-scan",
+        "full-stock-analysis",
+        "paper-trade-entry"
+      ]
+    },
+    "context": {
+      "contextNames": [
+        "orchestrator-prompt",
+        "market-knowledge",
+        "risk-management"
+      ]
+    }
+  },
+  "clientConfig": {
+    "kiroCli": {
+      "tools": ["@builtin"],
+      "allowedTools": ["@builtin"]
+    }
+  }
+}
