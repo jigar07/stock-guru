@@ -17,3 +17,9 @@ reports/
 
 # Temporary
 *.tmp
+
+# Secrets
+.env
+.env.*
+*.secret
+secrets/
